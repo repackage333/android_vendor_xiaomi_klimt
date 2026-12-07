@@ -1,0 +1,12 @@
+on post-fs-data
+    chmod 666 /proc/ppb/ppb_camera_power
+# __XIAOMI_CAMERA__ ADD
+    chmod 666 /proc/ppb/peak_power_mode
+# __XIAOMI_CAMERA__ END
+service camerahalserver /vendor/bin/hw/camerahalserver
+    class main
+    user cameraserver
+    group audio camera input drmrpc sdcard_rw system media graphics
+    ioprio rt 4
+    capabilities SYS_NICE
+    task_profiles CameraServiceCapacity MaxPerformance

@@ -1,0 +1,9 @@
+on post-fs-data
+    restorecon /vendor/bin/mt6379_nv_icc
+
+service mt6379_nv_icc /vendor/bin/mt6379_nv_icc -w
+    class main
+    user root
+    group root
+    oneshot
+
