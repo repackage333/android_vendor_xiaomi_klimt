@@ -1,0 +1,130 @@
+{
+    "CameraReclaim": {
+        "ReclaimActions": {
+            "kill_once": {
+                "psi_monitor": [
+                    {
+                        "enable": true,
+                        "kill_level": 0,
+                        "trigger": {
+                            "free": "0:307200",
+                            "cache": "0:1843200",
+                            "some_mem_psi": "1:-1"
+                        }
+                    },
+                    {
+                        "enable": true,
+                        "kill_level": 0,
+                        "trigger": {
+                            "some_mem_psi": "9:-1"
+                        }
+                    }
+                ]
+            },
+            "kill_target": {
+                "miuicam_open_event":[
+                    {
+                        "enable": true,
+                        "free_target": "409600",
+                        "target": "2048000",
+                        "kill_level": 0,
+                        "trigger": {
+                            "availablemem": "0:2048000"
+                        }
+                    }
+                ],
+                "miuicam_capture_event": [
+                    {
+                        "enable": true,
+                        "free_target": "204800",
+                        "target": "1536000",
+                        "kill_level": 0,
+                        "trigger": {
+                            "availablemem": "0:1228800"
+                        }
+                    }
+                ],
+                "3rdcam_open_event":[
+                    {
+                        "enable": true,
+                        "free_target": "307200",
+                        "target": "1536000",
+                        "kill_level": 0,
+                        "trigger": {
+                            "availablemem": "0:1536000"
+                        }
+                    }
+                ]
+            },
+            "reclaim_once": {
+                "3rdcam_open_event": [
+                    {
+                        "cpu_psi_target": 50,
+                        "enable": true,
+                        "target": "307200",
+                        "trigger": {
+                            "cache": "2048000:-1",
+                            "cpu_psi": "0:40",
+                            "free": "0:307200"
+                        }
+                    }
+                ],
+                "psi_monitor": [
+                    {
+                        "cpu_psi_target": 50,
+                        "enable": true,
+                        "target": 307200,
+                        "trigger": {
+                            "cache": "2048000:-1",
+                            "free": "0:204800"
+                        }
+                    }
+                ]
+            }
+        },
+        "killonce_configs" : [
+            {
+                "name": "kill_policy",
+                "config": {
+                    "oom_level": {
+                        "51200": 0,
+                        "89600": 100,
+                        "204800": 200,
+                        "256000": 251,
+                        "384000": 700,
+                        "393216": 702,
+                        "460800": 800
+                    },
+                    "some_psi": {
+                        "40": 50,
+                        "28": 51,
+                        "20": 101,
+                        "13": 251,
+                        "12": 701,
+                        "11": 702,
+                        "9": 800,
+                        "6": 900
+                    },
+                    "drop_threshold": {
+                        "51": 0,
+                        "101": 2,
+                        "251": 2,
+                        "701": 3,
+                        "702": 4,
+                        "800": 5,
+                        "900": 6,
+                        "905": 7
+                    },
+                    "deepkill_policy" : {
+                        "200": 4,
+                        "101": 16,
+                        "50": 32
+                    }
+                }
+            }
+        ],
+        "threshold": {
+            "duration_reclaim_capture": 10000
+        }
+    }
+}

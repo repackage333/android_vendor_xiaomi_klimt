@@ -1,0 +1,52 @@
+{
+    "PipelineName": "PreAnchorMfnrSatSnapshot",
+    "NodesList": {
+        "Node": [
+        {
+            "NodeName": "com.xiaomi.plugin.hwproc",
+            "NodeInstance": "PreBssInstance",
+            "NodeProperty": [
+                {
+                    "NodePropertyName": "NodeMask",
+                    "NodePropertyValue": 1
+                }
+            ]
+        },
+        {
+            "NodeName": "com.xiaomi.plugin.idle",
+            "NodeInstance": "IdleInstance",
+            "NodeProperty": [
+                {
+                    "NodePropertyName": "NodeMask",
+                    "NodePropertyValue": 1
+                }
+            ]
+        }
+      ]
+    },
+    "PortLinkages": {
+        "Link": [
+        {
+            "SrcPort": {
+                "PortId": 3,
+                "NodeInstance": "SourceBuffer"
+            },
+            "DstPort": {
+                "PortId": 0,
+                "NodeInstance": "PreBssInstance",
+                "PortFormat": "P010"
+            }
+        },
+        {
+            "SrcPort": {
+                "PortId": 0,
+                "NodeInstance": "PreBssInstance"
+            },
+            "DstPort": {
+                "PortId": 0,
+                "NodeInstance": "SinkBuffer0"
+            }
+        }
+        ]
+    }
+}

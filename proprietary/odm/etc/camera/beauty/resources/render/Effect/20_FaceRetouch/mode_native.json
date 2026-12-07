@@ -1,0 +1,47 @@
+{
+	"##":"质感(默认)模式",
+	"Type":"Effect",
+	"ExtraOption":
+	{
+		"RetouchFactorType": 0
+	},
+	"TrueSight":
+	[
+		{
+			"ConfigurePath":"Effects/0_Spotless/effect_default.json",
+			"Index":0,
+			"Mode":"Preview"
+		},
+		{
+			"ConfigurePath":"Effects/1_SkinSmoothNative/effect_preview.json",
+			"Index":1,
+			"Mode":"Preview"
+		},
+		{
+			"Index":2,
+			"Mode":"Capture",
+			"FaceRetouchEngine":
+			{
+				"Enable":false,
+				"PortraitureSwitch": false,
+				"BodySkinTunerSwitch":false
+			}
+		},
+		{
+			"Index":3,
+			"Mode":"Capture",
+			"ManualSpotless":
+			{
+				"BlackHead":
+				{
+					"Enable":false
+				}
+			}
+		},
+		{
+			"ConfigurePath":"Effects/1_SkinSmoothNative/effect_capture.json",
+			"Index":4,
+			"Mode":"Capture"
+		}
+	]
+}

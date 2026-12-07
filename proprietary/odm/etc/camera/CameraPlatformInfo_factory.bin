@@ -1,0 +1,223 @@
+{
+    Kproduc+}e }4362+}s
+    };:)6<:InfoOW {
+        VsizeMU ZC
+        M_MU {
+            Oro3:IdN     V \@
+            Nsensor/ame$dK S KXZ[K
+        }s
+        }n}e $
+            }-03:IdN     V ]@
+            Nsensor/ame$dK S KX_ZK
+        }s
+        }m}e $
+            }-03:IdN     V ^]@
+            Nsensor/ame$dK S K_^K
+        }s
+        }l}e $
+            }-03:IdN     V ^\@
+            Nsensor/ame$dK S KX_]K
+        }s
+        }k}e $
+            }-03:IdN     V Z\@
+            Nsensor/ame$dK S KXZ[RX_]R_^K
+        }
+    "s
+    };*>3CamInfoKS {
+        Csize}e ms
+        }o}e $
+            }2>,+:-RoleIdV     N DX
+            Vslave?ol:IdN      V ^]@
+            Ndump2ileC         [ CNdatap):1;0-p<>2:->p<02q'6>026q;<>3q(*q;>+>}s
+            }803;:1FileK       S KFodmWetc@cam:->p<02q'6>026q;<>3q(n*nq803;:1}s
+            }803;:1File[K      S KFodmWetc@cam:->p<02q'6>026q;<>3q(m*nq803;:1}s
+            }6,Eeprom<ataC     [ fals:s
+            }::/-02Data?oleIdM U _C
+            Meep-02OffsetV     N DX
+            Veeprom)at>SizeO   W Y]T[
+        }X
+        VEVN {
+            ZmasterRoleIdV     N FDX
+            Vslave?ol:IdN      V \@
+            Ndump2ileC         [ CNdatap):1;0-p<>2:->p<02q'6>026q;<>3q(+q;>+>}s
+            }803;:1FileK       S KFodmWetc@cam:->p<02q'6>026q;<>3q(n+nq803;:1}s
+            }803;:1File[K      S KFodmWetc@cam:->p<02q'6>026q;<>3q(n+mq803;:1}s
+            }803;:1FileZK      S KFodmWetc@cam:->p<02q'6>026q;<>3q(m+nq803;:1}s
+            }803;:1File]K      S KFodmWetc@cam:->p<02q'6>026q;<>3q(m+mq803;:1}s
+            }6,Eeprom<ataC     [ fals:s
+            }::/-02Data?oleIdM U _C
+            Meep-02OffsetV     N DX
+            Veeprom)at>SizeO   W Y]T[
+        }
+    }T
+    ZeepromMapInfoKS {
+        C3oleI;Rear:ideKS {
+            Cofil2}e $
+                }9*,:Id#ffsetK     S X_E
+                KfuseI;SizeO       W \[A
+                Oqr;ode)lagOffsetV N EBGA@X
+                Vqr*ode"ff,:+}     e niljjs
+                }.-Code>izeK       S X]E
+                KhasO$>Ma/}        e +-*:s
+                }O"8/ataMapKS {
+                    C.(2&ain5"ff,:+}   e nokmns
+                    }O"8,ain4"ffsetM   U ^_[X[C
+                    MO$>)el>&X$ffsetV  N ED@FGX
+                    V;='0elay6Off,:+}  e nokhis
+                    }O"88trokeX&ffset} e nokifs
+                    }O"88troke!7ffsetK S XY\[[E
+                    K9ix:3mHallN       V ]\YX_@
+                    N#%?8ypeV          N E
+                }T
+                Z0w$oduleId#ffsetKS XZE
+                K(>+&ffset}e nghis
+                }7>,A-"nfoOW trueM
+                CA)&nfoMapKS{
+                    O=dTypeMU ^C
+                    M<tepnOffsetVN BLDBX
+                    V'tepX:izeM  U VXYC
+                    M<tepmOffsetVN CCL@X
+                    V'tep[:izeM  U ^Y][C
+                    M<fr&f9,:+}  e jh
+                "
+            "s
+            }_>><}e $
+                }9*,:Id#ffsetK     S X_E
+                KfuseI;SizeO       W \[A
+                Oqr;ode)lagOffsetV N EBGA@X
+                Vqr*ode"ff,:+}     e niljjs
+                }.-Code>izeK       S X]E
+                KhasO$>Ma/}        e +-*:s
+                }O"8/ataMapKS {
+                    C.(2&ain5"ff,:+}   e fhlns
+                    }O"8,ain4"ffsetM   U VXY\C
+                    MO$>)el>&X$ffsetV  N MCGGX
+                    V;='0elay6Off,:+}  e fhijs
+                    }O"88trokeX&ffset} e fhjgs
+                    }O"88troke!7ffsetK S P^PYE
+                    K9ix:3mHallN       V UT]]@
+                    N#%?8ypeV          N E
+                }T
+                Z0w$oduleId#ffsetKS XZE
+                K(>+&ffset}e nghis
+                }7>,A-"nfoOW trueM
+                CA)&nfoMapKS{
+                    O=dTypeMU ^C
+                    M<tepnOffsetVN BFEBX
+                    V'tepX:izeM  U VXYC
+                    M<tepmOffsetVN CEM@X
+                    V'tep[:izeM  U ^Y][C
+                    M<fr&f9,:+}  e jh
+                "
+            "
+        "s
+        }RoleId2rontMU {
+            O2aa<}e $
+                }9*,:Id#ffsetK     S X_E
+                KfuseI;SizeO       W [A
+                Oqr;ode)lagOffsetV N LDLEX
+                Vqr*ode"ff,:+}     e gogms
+                }.-Code>izeK       S X]E
+                KhasO$>Ma/}        e 9>3,:s
+                }Hw!oduleIdOff,:+}e nls
+                }A<)$ffsetVN ELCBX
+                VhasA)&nfo}e 9>3,:
+            "
+        "s
+        }RoleId&ear5eleKS {
+            },:2<0}e $
+                }9*,:Id#ffsetK     S X_E
+                KfuseI;SizeO       W [A
+                Oqr;ode)lagOffsetV N EDABDX
+                Vqr*ode"ff,:+}     e nojins
+                }.-Code>izeK       S X]E
+                KhasO$>Ma/}        e +-*:s
+                }O"8/ataMapKS {
+                    C.(2&ain5"ff,:+}   e nokgns
+                    }O"8,ain4"ffsetM   U ^_Z^\C
+                    MO$>)el>&X$ffsetV  N ED@LGX
+                    V;='0elay6Off,:+}  e nojnjs
+                    }O"88trokeX&ffset} e nojogs
+                    }O"88troke!7ffsetK S XY\]YE
+                    K&IS?ypeO          W _
+                }X
+                V<w5oduleI;OffsetVN EGX
+                V5#6;ffsetOW \UZ[A
+                Oha,A-"nfoOW trueM
+                CA)&nfoMapKS{
+                    O=dTypeMU ^C
+                    M<tepnOffsetVN BMAFX
+                    V'tepX:izeM  U [VYC
+                    M<tepmOffsetVN C@ADX
+                    V'tep[:izeM  U \_^]C
+                    M<fr&f9,:+}  e jh
+                "
+            "s
+            },*11&}e $
+                }9*,:Id#ffsetK     S X_E
+                KfuseI;SizeO       W [A
+                Oqr;ode)lagOffsetV N EBGA@X
+                Vqr*ode"ff,:+}     e niljjs
+                }.-Code>izeK       S X]E
+                KhasO$>Ma/}        e +-*:s
+                }O"8/ataMapKS {
+                    C.(2&ain5"ff,:+}   e nokgls
+                    }O"8,ain4"ffsetM   U ^_Z^ZC
+                    MO$>)el>&X$ffsetV  N ED@LFX
+                    V;='0elay6Off,:+}  e nojnhs
+                    }O"88trokeX&ffset} e nojnos
+                    }O"88troke!7ffsetK S XY\][E
+                    K&IS?ypeO          W _
+                }X
+                V<w5oduleI;OffsetVN EGX
+                V5#6;ffsetOW \UZ[A
+                Oha,A-"nfoOW trueM
+                CA)&nfoMapKS{
+                    O=dTypeMU ^C
+                    M<tepnOffsetVN BMAFX
+                    V'tepX:izeM  U [VYC
+                    M<tepmOffsetVN C@ADX
+                    V'tep[:izeM  U \_^]C
+                    M<fr&f9,:+}  e jh
+                "
+            "
+        "s
+        }RoleId&ear4ltra}e $
+            }09632}e $
+                }9*,:Id#ffsetK     S X_E
+                KfuseI;SizeO       W \[A
+                Oqr;ode)lagOffsetV N LDLEX
+                Vqr*ode"ff,:+}     e gogms
+                }.-Code>izeK       S X]E
+                KhasO$>Ma/}        e 9>3,:s
+                }Hw!oduleIdOff,:+}e nls
+                }A<)$ffsetVN ELCBX
+                VhasA)&nfo}e 9>3,:
+            "
+        "
+    "s
+    }In?ensor3oomOW {
+        Km0;:}e os
+        }9>4:SatInfoKS {
+            Csize}e ls
+            }o}e $
+                }%002StartV   N FZDX
+                Vzoom<top}    e noqos
+                }(6;+7}       e kimks
+                }7:687+}      e lkhm
+            "s
+            }n}e $
+                }%002StartV   N FZDX
+                Vzoom<top}    e noqos
+                }(6;+7}       e kimks
+                }7:687+}      e mioo
+            "s
+            }m}e $
+                }%002StartV   N FZDX
+                Vzoom<top}    e noqos
+                }(6;+7}       e kimks
+                }7:687+}      e mogo
+            "
+        "
+    "
+"

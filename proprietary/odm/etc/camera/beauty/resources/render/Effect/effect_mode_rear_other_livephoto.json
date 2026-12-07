@@ -1,0 +1,14 @@
+{
+	"##":"后置其他模式",
+	"Type":"EffectCategory",
+	"TrueSight":
+	[
+		{
+			"ExtraOptionPath":"0_ExtraOption/mode_rear_other.json"
+		},
+		{
+			"ConfigurePath":"20_FaceRetouch/mode_rear_other.json",
+			"Index":20
+		}
+	]
+}

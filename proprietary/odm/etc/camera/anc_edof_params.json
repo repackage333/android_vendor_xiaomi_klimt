@@ -1,0 +1,10 @@
+{
+    "EDOF": {
+        "REAR_MAIN_1": {
+            "HEAD_INFO": {
+                "TRIGGER_GAIN_1": 100
+            },
+            "PROFILE_1": {}
+        }
+    }
+}
