@@ -38,14 +38,13 @@
         <data cmd="PERF_RES_SCHED_CORE_CTL_POLICY_ENABLE" param1="0"></data>
     </scenario>
     <scenario powerhint="LAUNCH">
-        <!-- <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data> -->
-        <!-- <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2850000"></data> -->
-        <!-- <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="3000000"></data> -->
-        <!-- <data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data> -->
-        <!-- <data cmd="PERF_RES_FPS_FPSGO_THRM_ENABLE" param1="0"></data> -->
-        <!-- <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data> -->
-        <!-- <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="100"></data> -->
-        <!-- <data cmd="PERF_RES_PERF_TASK_TURBO" param1="15"></data> -->
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2400000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="2800000"></data>
+        <data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>
+        <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="100"></data>
+        <data cmd="PERF_RES_PERF_TASK_TURBO" param1="15"></data>
     </scenario>
     <scenario powerhint="MTKPOWER_HINT_EXT_LAUNCH">
         <!--  <data cmd="PERF_RES_DRAM_OPP_MIN" param1="2"></data> -->
