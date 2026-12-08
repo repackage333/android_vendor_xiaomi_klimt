@@ -2972,7 +2972,7 @@ PRODUCT_PACKAGES += \
     libmisoundparser \
     APUWareApusysAidlServer \
     APUWareUtilsAidlServer \
-    android.frameworks.displayservice@1.0.vendor \
+    android.frameworks.displayservice@1.0 \
     android.hardware.audio.common_v3_vendor \
     android.hardware.audio.core-impl-mediatek \
     android.hardware.audio.core.sounddose_v2_vendor \
@@ -2984,7 +2984,7 @@ PRODUCT_PACKAGES += \
     android.hardware.power-service-mediatek \
     android.media.audio.common.types_v3_vendor \
     android.media.audio.common.types_v5_vendor \
-    android.system.suspend@1.0.vendor \
+    android.system.suspend@1.0 \
     c2.dolby.client \
     c2.dolby.hevc.dec \
     c2.dolby.hevc.sec.dec \
