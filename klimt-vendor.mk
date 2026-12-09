@@ -4951,7 +4951,14 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libscltm_so \
     vendor_lib64_mtk000_mipi_raw_IdxMgr_so \
     vendor_lib64_mtk000_mipi_raw_tuning_so \
-    vendor_lib64_temp_libmtkcam_ulog_so
+    vendor_lib64_temp_libmtkcam_ulog_so \
+    MiuiCamera \
+    libcamera_algoup_jni.xiaomi_miuicamera \
+    libcamera_ispinterface_jni.xiaomi_miuicamera \
+    libcamera_mianode_jni.xiaomi_miuicamera \
+    libmtkisp_metadata_sys_miuicamera \
+    vendor.mediatek.hardware.camera.isphal-V1-ndk_miuicamera \
+    vendor.mediatek.hardware.camera.isphal@1.0_miuicamera
 
 PRODUCT_BOOT_JARS += \
     system_ext:mediatek-common \
