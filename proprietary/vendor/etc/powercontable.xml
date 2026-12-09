@@ -529,7 +529,7 @@
         <Compare>more</Compare>
         <MaxValue>2000</MaxValue>
         <MinValue>10</MinValue>
-        <DefaultValue>100</DefaultValue>
+        <DefaultValue>250</DefaultValue>
         <InitWrite>1</InitWrite>
     </CMD>
     <CMD name="PERF_RES_POWERHAL_TOUCH_BOOST_EAS_BOOST" id="0x03408300">
@@ -537,7 +537,7 @@
         <Compare>more</Compare>
         <MaxValue>100</MaxValue>
         <MinValue>0</MinValue>
-        <DefaultValue>0</DefaultValue>
+        <DefaultValue>35</DefaultValue>
         <InitWrite>1</InitWrite>
     </CMD>
     <CMD name="PERF_RES_POWERHAL_TOUCH_BOOST_EAS_BOOST_FG" id="0x03408c00">
@@ -545,7 +545,7 @@
         <Compare>more</Compare>
         <MaxValue>100</MaxValue>
         <MinValue>0</MinValue>
-        <DefaultValue>0</DefaultValue>
+        <DefaultValue>35</DefaultValue>
         <InitWrite>1</InitWrite>
     </CMD>
     <CMD name="PERF_RES_POWERHAL_TOUCH_BOOST_PREFER_IDLE_TA" id="0x03408d00">
@@ -553,7 +553,7 @@
         <Compare>more</Compare>
         <MaxValue>100</MaxValue>
         <MinValue>0</MinValue>
-        <DefaultValue>0</DefaultValue>
+        <DefaultValue>1</DefaultValue>
         <InitWrite>1</InitWrite>
     </CMD>
     <CMD name="PERF_RES_POWERHAL_TOUCH_BOOST_PREFER_IDLE_FG" id="0x03408e00">
@@ -561,7 +561,7 @@
         <Compare>more</Compare>
         <MaxValue>100</MaxValue>
         <MinValue>0</MinValue>
-        <DefaultValue>0</DefaultValue>
+        <DefaultValue>1</DefaultValue>
         <InitWrite>1</InitWrite>
     </CMD>
     <CMD name="PERF_RES_POWERHAL_TOUCH_BOOST_UP" id="0x03408f00">
